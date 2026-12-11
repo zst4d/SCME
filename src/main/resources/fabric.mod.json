@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "scme",
+  "version": "${version}",
+  "name": "SCME",
+  "description": "Streamlined Chunk Management Engine — controlled-concurrency chunk scheduling for low-core-count CPUs. Alternative to C2ME, not a fork. Milestone 0: investigation only, no scheduling changes active yet.",
+  "authors": [
+    "Zst4d"
+  ],
+  "license": "MIT",
+  "icon": "assets/scme/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.zst4d.scme.ScmeMod"
+    ]
+  },
+  "mixins": [
+    "scme.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.14",
+    "minecraft": "~1.20.1",
+    "java": ">=17",
+    "fabric-api": "*"
+  }
+}
